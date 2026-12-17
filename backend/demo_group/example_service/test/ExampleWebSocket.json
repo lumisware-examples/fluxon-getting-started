@@ -1,0 +1,10 @@
+{
+  "case": "ws",
+  "com_code": "fluxondemo",
+  "group": "demo_group",
+  "service": "example_service",
+  "call": "ExampleWebSocket",
+  "c_code": "KOR",
+  "cache_sec": 0,
+  "request_data": {}
+}

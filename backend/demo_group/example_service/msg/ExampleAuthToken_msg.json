@@ -1,0 +1,16 @@
+{
+  "KOR": {
+    "0": "실습 인증 토큰 요청을 처리했습니다.",
+    "10": "action에 issue, read 또는 renew를 입력하세요.",
+    "11": "발급받은 실습 토큰을 demo_token에 넣으세요.",
+    "12": "fluxondemo 회사의 실습 환경에서 실행하세요.",
+    "13": "이 예제에서 발급한 실습 토큰을 사용하세요."
+  },
+  "USA": {
+    "0": "The demo authentication token request is complete.",
+    "10": "Set action to issue, read or renew.",
+    "11": "Paste the demo token into demo_token.",
+    "12": "Run this lesson in the fluxondemo environment.",
+    "13": "Use a token issued by this lesson."
+  }
+}

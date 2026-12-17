@@ -1,0 +1,10 @@
+{
+  "KOR": {
+    "0": "실습 일정을 등록했습니다.",
+    "10": "첫 실행은 1–30분 뒤의 정수로 입력하세요."
+  },
+  "USA": {
+    "0": "Registered the exercise schedule.",
+    "10": "Enter the first run as an integer from 1 to 30 minutes ahead."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "KOR": {
+    "0": "WebSocket 실습을 종료했습니다.",
+    "10": "WebSocket으로 연결해 호출하세요.",
+    "11": "100바이트 바이너리 데이터를 보내세요.",
+    "12": "앞 10바이트는 출력 가능한 ASCII여야 합니다.",
+    "13": "WebSocket 응답을 보내지 못했습니다."
+  },
+  "USA": {
+    "0": "Closed the WebSocket exercise.",
+    "10": "Connect over WebSocket to call this module.",
+    "11": "Send 100 bytes of binary data.",
+    "12": "The first 10 bytes must be printable ASCII.",
+    "13": "Could not send the WebSocket response."
+  }
+}
